@@ -10,5 +10,6 @@
 
 **shepard_metzler_5_parts**
 * pytorch化中（in progress, 谷口）
+
 **shepard_metzler_7_parts**
 * pytorch化済みのものが`/share/dataset/GQN/`に

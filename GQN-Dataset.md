@@ -3,6 +3,7 @@
 **mazes**
 
 **rooms_free_camera_no_object_rotations**
+* pytorch化済みのものが`/share/dataset/GQN/`に
 
 **rooms_free_camera_with_object_rotations**
 

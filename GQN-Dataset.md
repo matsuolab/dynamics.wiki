@@ -30,7 +30,7 @@ PyTorch化する用と学習回す用でコンテナを分けた方が色々と�
 1. ①をcloneして、`pyenv local 2.x.x`
 1. `pip install gsutil` (__gsutilはPython3系では動かないので注意__)
 1. `gsutil -m cp -R gs://gqn-dataset/<dataset> .`
-1. `pyenv local 3.6.x` (①は3.6以降でしか動かない)
+1. `pyenv local 3.6.x` (①はPython3.6以上でしか動かない)
 1. `pip install torch tensorflow` (× `tensorflow-gpu` GPU版だと変換が遅くなります)
 1. `python convert2torch.py <dataset>`
 1. コンテナをexitして、`docker cp <コンテナID>:/path/to/dataset/ /share/dataset/GQN`でshareにコピー
